@@ -75,8 +75,7 @@ SECTIONS = [
 ]
 ABOUT = ("s07", "07", "About πAI Lab", "",
          "Founded in September 2026, πAI Lab is part of the International Academy of Phronesis Medicine (Guangdong). "
-         "It is led by Fuchu He, Academician of the Chinese Academy of Sciences, and takes the π-HuB international big-science programme, "
-         "the Proteomic Navigator of the Human Body, as its academic foundation.\n\n"
+         "It is led by Fuchu He, Academician of the Chinese Academy of Sciences, and takes π-HuB as its academic foundation.\n\n"
          "Its founder, Zaoqu Liu, is a Biomedical Multimodal Large Model Scientist at the Academy.")
 CONTACT = ("s08", "08", "Collaboration and Contact", "",
            "πAI Lab looks forward to working with colleagues across AI for Science to drive a leap in the scale of scientific discovery.\n\n"
@@ -88,6 +87,11 @@ CONTEXT = [
     "AI has found its growth law: as data, compute and models continue to be invested, capability keeps leaping forward. "
     "Scientific discovery has yet to find one. Data is scattered across databases, tools and methods lie in papers and experience, "
     "and knowledge can rarely be traced to its original evidence. Agents keep being replaced, while the foundation of research never accumulates.",
+    "πAI Lab's mission shares its lineage with π-HuB, the Proteomic Navigator of the Human Body. Initiated by Fuchu He, Academician of the Chinese Academy of Sciences, "
+    "who serves as its chief scientist, π-HuB is an international big-science programme led by Chinese scientists. Its white paper was published in Nature in 2024, "
+    "and it received national approval in 2026. It decodes the human proteome systematically, builds infrastructure that the life sciences share, "
+    "and will produce human proteome data and knowledge on an unprecedented scale. πAI Lab takes π-HuB as its academic foundation: "
+    "π-HuB gives the biomedical world model and research agents a solid scientific foundation, and πAI Lab uses AI to extend π-HuB's capacity for discovery.",
 ]
 
 # Figures: equal visual area, consistent card padding, rendered at 2x the display width.

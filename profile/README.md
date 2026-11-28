@@ -15,6 +15,8 @@ AI for Science, the use of artificial intelligence to drive scientific research,
 
 AI has found its growth law: as data, compute and models continue to be invested, capability keeps leaping forward. Scientific discovery has yet to find one. Data is scattered across databases, tools and methods lie in papers and experience, and knowledge can rarely be traced to its original evidence. Agents keep being replaced, while the foundation of research never accumulates.
 
+πAI Lab's mission shares its lineage with π-HuB, the Proteomic Navigator of the Human Body. Initiated by Fuchu He, Academician of the Chinese Academy of Sciences, who serves as its chief scientist, π-HuB is an international big-science programme led by Chinese scientists. Its white paper was published in Nature in 2024, and it received national approval in 2026. It decodes the human proteome systematically, builds infrastructure that the life sciences share, and will produce human proteome data and knowledge on an unprecedented scale. πAI Lab takes π-HuB as its academic foundation: π-HuB gives the biomedical world model and research agents a solid scientific foundation, and πAI Lab uses AI to extend π-HuB's capacity for discovery.
+
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/s01-m-dark.webp">
   <source media="(max-width: 600px)" srcset="./assets/s01-m-light.webp">
@@ -118,7 +120,7 @@ The more is invested, the deeper the infrastructure, the more accurate the model
   <img src="./assets/s07-d-light.webp" width="100%" alt="07 About πAI Lab">
 </picture>
 
-Founded in September 2026, πAI Lab is part of the International Academy of Phronesis Medicine (Guangdong). It is led by Fuchu He, Academician of the Chinese Academy of Sciences, and takes the π-HuB international big-science programme, the Proteomic Navigator of the Human Body, as its academic foundation.
+Founded in September 2026, πAI Lab is part of the International Academy of Phronesis Medicine (Guangdong). It is led by Fuchu He, Academician of the Chinese Academy of Sciences, and takes π-HuB as its academic foundation.
 
 Its founder, Zaoqu Liu, is a Biomedical Multimodal Large Model Scientist at the Academy.
 
