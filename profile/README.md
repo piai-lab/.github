@@ -6,7 +6,7 @@
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/mission-m-dark.webp">
   <source media="(max-width: 600px)" srcset="./assets/mission-m-light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/mission-d-dark.webp">
-  <img src="./assets/mission-d-light.webp" width="100%" alt="Mission: To let scientific discovery grow with investment as the capabilities of AI do, and to make major original discoveries at the frontier of science, especially in biomedicine. Infrastructure, models and agents.">
+  <img src="./assets/mission-d-light.webp" width="100%" alt="Mission: To build a system in which scientific discovery iterates autonomously and advances by leaps, and to make major original discoveries at the frontier of science, especially in biomedicine. Infrastructure, models and agents.">
 </picture>
 
 <br>
@@ -19,14 +19,14 @@ AI has found its growth law: as data, compute and models continue to be invested
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/s01-m-dark.webp">
   <source media="(max-width: 600px)" srcset="./assets/s01-m-light.webp">
   <source media="(prefers-color-scheme: dark)" srcset="./assets/s01-d-dark.webp">
-  <img src="./assets/s01-d-light.webp" width="100%" alt="01 Three Layers. Infrastructure first, with models and research agents built upon it.">
+  <img src="./assets/s01-d-light.webp" width="100%" alt="01 Three Layers. Infrastructure, models and research agents, connected as one research system.">
 </picture>
 
 <p align="center">
   <img src="./assets/fig-s01.webp" width="626" alt="Three stacked layers: infrastructure (knowledge, data, tools, environments), the biomedical world model, and research agents.">
 </p>
 
-πAI Lab puts infrastructure first and builds a research system of three connected layers. Infrastructure makes scientific resources usable, trustworthy and cumulative for agents. Models, built on it, learn how natural and living systems operate. Research agents, relying on both, carry out research independently.
+πAI Lab builds a research system of three connected layers: infrastructure, models and research agents. Infrastructure makes scientific resources usable, trustworthy and cumulative for agents. Models, built on it, learn how natural and living systems operate. Research agents, relying on both, carry out research independently.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/s02-m-dark.webp">
@@ -120,7 +120,7 @@ The more is invested, the deeper the infrastructure, the more accurate the model
 
 Founded in September 2026, πAI Lab is part of the International Academy of Phronesis Medicine (Guangdong). It is led by Fuchu He, Academician of the Chinese Academy of Sciences, and takes the π-HuB international big-science programme, the Proteomic Navigator of the Human Body, as its academic foundation.
 
-Its founder, Zaoqu Liu, is a Biomedical Multimodal Large Model Scientist at the Academy and holds a PhD in Pathology and Pathophysiology from Peking Union Medical College.
+Its founder, Zaoqu Liu, is a Biomedical Multimodal Large Model Scientist at the Academy.
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/s08-m-dark.webp">

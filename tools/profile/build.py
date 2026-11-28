@@ -19,17 +19,17 @@ ROOT = HERE.parent.parent / "profile"
 ASSETS = ROOT / "assets"
 SRC_FIGS = HERE / "figures"
 
-MISSION = ("To let scientific discovery grow with investment as the capabilities of AI do, "
+MISSION = ("To build a system in which scientific discovery iterates autonomously and advances by leaps, "
            "and to make major original discoveries at the frontier of science, especially in biomedicine.")
 QUOTE = ("When scientific discovery has a growth law of its own, "
          "major original discoveries can be expected to emerge in an unbroken stream.")
 
 # (id, number, title, subhead, figure source, figure alt, body markdown)
 SECTIONS = [
-    ("s01", "01", "Three Layers", "Infrastructure first, with models and research agents built upon it.",
+    ("s01", "01", "Three Layers", "Infrastructure, models and research agents, connected as one research system.",
      "02-three-layers.webp",
      "Three stacked layers: infrastructure (knowledge, data, tools, environments), the biomedical world model, and research agents.",
-     "πAI Lab puts infrastructure first and builds a research system of three connected layers. "
+     "πAI Lab builds a research system of three connected layers: infrastructure, models and research agents. "
      "Infrastructure makes scientific resources usable, trustworthy and cumulative for agents. "
      "Models, built on it, learn how natural and living systems operate. "
      "Research agents, relying on both, carry out research independently."),
@@ -77,8 +77,7 @@ ABOUT = ("s07", "07", "About πAI Lab", "",
          "Founded in September 2026, πAI Lab is part of the International Academy of Phronesis Medicine (Guangdong). "
          "It is led by Fuchu He, Academician of the Chinese Academy of Sciences, and takes the π-HuB international big-science programme, "
          "the Proteomic Navigator of the Human Body, as its academic foundation.\n\n"
-         "Its founder, Zaoqu Liu, is a Biomedical Multimodal Large Model Scientist at the Academy "
-         "and holds a PhD in Pathology and Pathophysiology from Peking Union Medical College.")
+         "Its founder, Zaoqu Liu, is a Biomedical Multimodal Large Model Scientist at the Academy.")
 CONTACT = ("s08", "08", "Collaboration and Contact", "",
            "πAI Lab looks forward to working with colleagues across AI for Science to drive a leap in the scale of scientific discovery.\n\n"
            "**Website**&ensp;[piailab.cn](https://piailab.cn)&emsp;&emsp;**Email**&ensp;[liuzaoqu@163.com](mailto:liuzaoqu@163.com)")
