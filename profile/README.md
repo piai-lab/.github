@@ -15,6 +15,10 @@ AI for Science, the use of artificial intelligence to drive scientific research,
 
 AI has found its growth law: as data, compute and models continue to be invested, capability keeps leaping forward. Scientific discovery has yet to find one. Data is scattered across databases, tools and methods lie in papers and experience, and knowledge can rarely be traced to its original evidence. Agents keep being replaced, while the foundation of research never accumulates.
 
+πAI Lab's mission shares its lineage with π-HuB, the Proteomic Navigator of the Human Body. π-HuB was initiated by Fuchu He, Academician of the Chinese Academy of Sciences, who serves as its chief scientist. Its white paper, co-signed by scientists from 18 countries, was published in Nature in 2024, and in 2026 it received national approval as China's first international big-science programme in biomedicine. The International Academy of Phronesis Medicine (Guangdong) is its implementing institution.
+
+π-HuB characterises the states of health and disease in the human body through the proteome, and uses AI to simulate how those states evolve and to plan the path from disease back to health. Its goals meet those of πAI Lab's research system: the standardised, large-scale human proteome data that π-HuB produces gives the biomedical world model and research agents their foundation, and the infrastructure, models and agents that πAI Lab builds bring scientific intelligence to π-HuB's navigation.
+
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="./assets/s01-m-dark.webp">
   <source media="(max-width: 600px)" srcset="./assets/s01-m-light.webp">
@@ -118,7 +122,7 @@ The more is invested, the deeper the infrastructure, the more accurate the model
   <img src="./assets/s07-d-light.webp" width="100%" alt="07 About πAI Lab">
 </picture>
 
-Founded in September 2026, πAI Lab is part of the International Academy of Phronesis Medicine (Guangdong). It is led by Fuchu He, Academician of the Chinese Academy of Sciences, and takes the π-HuB international big-science programme, the Proteomic Navigator of the Human Body, as its academic foundation.
+Founded in September 2026, πAI Lab is part of the International Academy of Phronesis Medicine (Guangdong). It is led by Fuchu He, Academician of the Chinese Academy of Sciences, and takes π-HuB as its academic foundation.
 
 Its founder, Zaoqu Liu, is a Biomedical Multimodal Large Model Scientist at the Academy.
 
